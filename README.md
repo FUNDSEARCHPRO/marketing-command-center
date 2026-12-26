@@ -3,7 +3,24 @@
 Local campaign planning, bilingual draft review and measurement. This independent community build has no publishing, cloud or payment integration.
 
 <a id="first-contribution"></a>
-## First contribution · Primera contribución
+## Founding 20 · Tu primera contribución
+
+We recognize the first 20 external volunteers whose meaningful pull requests are merged after manual review. Pick an open task, comment “I’d like to help” and link the issue in your pull request. Use fictional data only.
+
+Reconocemos a las primeras 20 personas externas que colaboren de forma voluntaria y cuyo aporte significativo se integre tras una revisión manual. Elige una tarea abierta, comenta «Quiero ayudar» y enlaza la tarea en tu propuesta de cambios. Usa solo datos ficticios.
+
+[Recognition and badge · Reconocimiento e insignia](FOUNDERS.md) · [Progress · Progreso](CONTRIBUTORS.md)
+
+| Task · Tarea | Estimate · Duración estimada |
+| --- | --- |
+| [#1 Spanish KPI guide · Guía de métricas](https://github.com/FUNDSEARCHPRO/marketing-command-center/issues/1) | 15–25 min |
+| [#2 Keyboard focus · Foco del teclado](https://github.com/FUNDSEARCHPRO/marketing-command-center/issues/2) | 35–60 min |
+| [#3 CTR dates · Fechas del CTR](https://github.com/FUNDSEARCHPRO/marketing-command-center/issues/3) | 20–35 min |
+| [#4 Review prompts · Mensajes de revisión](https://github.com/FUNDSEARCHPRO/marketing-command-center/issues/4) | 25–40 min |
+| [#5 CSV example · Ejemplo CSV](https://github.com/FUNDSEARCHPRO/marketing-command-center/issues/5) | 20–30 min |
+| [#6 UTM links · Enlaces UTM](https://github.com/FUNDSEARCHPRO/marketing-command-center/issues/6) | 15–30 min |
+
+### First contribution · Primera contribución
 
 [Choose a first task](CONTRIBUTING.md) in documentation, accessibility, translation or offline tests. No local AI model required. [Read the privacy guide](SECURITY.md) before sharing examples.
 
