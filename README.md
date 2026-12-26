@@ -68,3 +68,28 @@ En AI & settings puedes crear una copia de seguridad. Los datos locales no está
 Run `python -B test_community.py` in the extracted directory. Try keyboard navigation, improve translations or add fictional test cases. See SECURITY.md. All merges require manual review.
 
 Ejecuta las pruebas con datos ficticios. Puedes mejorar la navegación por teclado o las traducciones. Todas las contribuciones requieren revisión manual.
+
+
+### Sample CSV import
+
+Copy this fictional example into a `.csv` file and import it from Performance to try the flow:
+
+```csv
+brand,metric,start,end,channel,language,value,source
+services,impressions,2026-01-01,2026-01-31,organic,en,800,fictional-example
+services,clicks,2026-01-01,2026-01-31,organic,en,40,fictional-example
+```
+
+Adjust the dates to the period you want to measure, keeping them in ISO format (`YYYY-MM-DD`). Importing the same series again with an overlapping period will reject the entire import, so change the dates or remove the earlier rows before re-importing.
+
+### Importación CSV de ejemplo
+
+Copia este ejemplo ficticio en un archivo `.csv` e impórtalo desde Performance para probar el flujo:
+
+```csv
+brand,metric,start,end,channel,language,value,source
+services,impressions,2026-01-01,2026-01-31,organic,es,800,ejemplo-ficticio
+services,clicks,2026-01-01,2026-01-31,organic,es,40,ejemplo-ficticio
+```
+
+Ajusta las fechas al periodo que quieras medir, manteniendo el formato ISO (`YYYY-MM-DD`). Si importas la misma serie otra vez con un periodo que se solapa, se rechazará toda la importación, así que cambia las fechas o elimina las filas anteriores antes de volver a importar.
