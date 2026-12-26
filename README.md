@@ -2,6 +2,15 @@
 
 Local campaign planning, bilingual draft review and measurement. This independent community build has no publishing, cloud or payment integration.
 
+<a id="first-contribution"></a>
+## First contribution · Primera contribución
+
+[Choose a first task](CONTRIBUTING.md) in documentation, accessibility, translation or offline tests. No local AI model required. [Read the privacy guide](SECURITY.md) before sharing examples.
+
+[Elige tu primera tarea](CONTRIBUTING.md) de documentación, accesibilidad, traducción o pruebas sin conexión. Puedes participar en español. Usa solo datos ficticios.
+
+[MIT license · Licencia MIT](LICENSE)
+
 ## Start on Windows
 
 1. Extract the entire ZIP into a new writable folder outside any synced folder. Keep the web folder beside dashboard.py.
