@@ -1,0 +1,14 @@
+*
+!/.gitignore
+!/README.md
+!/SECURITY.md
+!/START-COMMUNITY.cmd
+!/START-WITH-LOCAL-AI.cmd
+!/choose_models.py
+!/dashboard.py
+!/router.py
+!/test_community.py
+!/web/
+!/web/index.html
+!/web/app.js
+!/web/style.css
