@@ -1,6 +1,7 @@
 import csv, datetime as dt, http.client, io, json, os, sqlite3, tempfile, threading, unittest
 from pathlib import Path
 from unittest.mock import patch
+from urllib.parse import parse_qs, urlsplit
 from dashboard import Data, Server, Worker, utm, safe_csv, Rejected
 from router import TASKS, fields, metric_values, validate_brief, routes
 
@@ -34,6 +35,14 @@ class Community(unittest.TestCase):
     def test_utm(self):
         url=utm(dict(url="https://example.invalid/?utm_source=x&keep=y",source="news",medium="print",campaign="test",content="one"))
         self.assertIn("keep=y&utm_source=news",url)
+        tagged=utm(dict(url="https://example.invalid/guide?keep=yes&utm_source=old#start",source="news",medium="print",campaign="test",content="one"))
+        parsed=urlsplit(tagged)
+        params=parse_qs(parsed.query)
+        self.assertEqual(parsed.scheme,"https")
+        self.assertEqual(params["utm_source"],["news"])
+        self.assertEqual(tagged.count("utm_source="),1)
+        self.assertEqual(params["keep"],["yes"])
+        self.assertEqual(parsed.fragment,"start")
     def test_secret(self):
         for v in ("password=example","person@example.invalid","token: abc"):
             self.assertRaises(Rejected,validate_brief,v)
